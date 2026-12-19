@@ -2,7 +2,7 @@
 // the lesson markup, answer logic, links and form values intact.
 (() => {
   "use strict";
-  const config = {"source": "de", "course": "ar", "version": "6e6748e860", "reference": false, "mixed": false};
+  const config = {"source": "de", "course": "ar", "version": "4ffe69c995", "reference": false, "mixed": false};
   const root = new URL("../", document.currentScript.src);
   const preference = "boulingua.explanations.v1";
   const label = {
