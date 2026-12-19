@@ -101,7 +101,7 @@ html[data-explanations] main :is(p,li,h1,h2,h3,h4,summary,td,th) {overflow-wrap:
   .explain-row.container {
     display:grid;
     grid-template-columns:1fr auto;
-    gap:0;
+    gap:0 1.2rem;
     padding:.3rem 1.2rem;
   }
   .explain-row label {font-size:1.4rem}
