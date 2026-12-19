@@ -27,8 +27,8 @@ enableRobotsTXT = true
   hideCredits = true
   hideColorSchemeToggle = true
   colorScheme = "auto"
-  customJS = ["js/uebung.js"]
-  customCSS = ["css/tokens.css", "css/custom.css", "css/lesen.css"]
+  customJS = ["js/uebung.js", "js/explanations.js"]
+  customCSS = ["css/tokens.css", "css/custom.css", "css/lesen.css", "css/explanations.css"]
 [params.plausible]
   domain = "boulingua.github.io/afl"
   src = "https://analytics.hellebo.de/js/script.file-downloads.outbound-links.js"
